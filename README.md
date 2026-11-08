@@ -1,5 +1,8 @@
-## hi, i'm the null crafter
+## TheNullCrafter
 
-hello. welcome to my github profile. i basically do web stuff. i don't hate the modern web bc we are never going back to the 90s. let's ride the wave and see where it takes us!
+Web dev, vibe programmer, toucher of computer.
 
+Where you can find me:
+* Personal website: [null-crafter.com](https://null-crafter.com)
+* Codeberg: https://codeberg.org/null-crafter
 
