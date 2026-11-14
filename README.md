@@ -1,6 +1,6 @@
 ## TheNullCrafter
 
-Web dev, vibe programmer, toucher of computer.
+Computer toucher, reader of books, programmer on the internet.
 
 Where you can find me:
 * Personal website: [null-crafter.com](https://null-crafter.com)
