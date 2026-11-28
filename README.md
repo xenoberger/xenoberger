@@ -3,7 +3,7 @@
 Computer toucher, reader of books, programmer on the internet.
 
 Where you can find me:
-* Personal website: [nc.heliosvoid.com](https://nc.heliosvoid.com/)
+* Personal website: [xb.heliosvoid.com](https://nc.heliosvoid.com/)
 * Codeberg: https://codeberg.org/null-crafter
 
 
