@@ -4,7 +4,8 @@ Computer toucher, reader of books, programmer on the internet.
 
 Where you can find me:
 * Personal website: [xb.heliosvoid.com](https://xb.heliosvoid.com/)
-* Codeberg: [xenoberger](https://codeberg.org/xenoberger)
+* Codeberg: [xb](https://codeberg.org/xb)
+* Sourcehut: [`~xenoberg`](https://sr.ht/~xenoberg/)
 
 
 Where you can find the pfp:
