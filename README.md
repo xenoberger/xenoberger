@@ -15,4 +15,5 @@ Where you can find the original pfp:
 Language pack status:
 * EN: installed
 * CN: installed
+* JP: pending
 * FR: pending
