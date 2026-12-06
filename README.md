@@ -8,5 +8,11 @@ Where you can find me:
 * Sourcehut: [`~xenoberg`](https://sr.ht/~xenoberg/)
 
 
-Where you can find the pfp:
+Where you can find the original pfp:
 * [pixiv.net/en/artworks/127726378](https://www.pixiv.net/en/artworks/127726378)
+
+
+Language pack status:
+* EN: installed
+* CN: installed
+* FR: pending
