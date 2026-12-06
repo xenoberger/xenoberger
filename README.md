@@ -1,6 +1,6 @@
 ## Xenoberger
 
-Computer toucher, reader of books, programmer on the internet.
+Intimate toucher of computers, reader of ancient grimoires, harmonic chaos of contraries, proudly graduated from Goldsmiths' College.
 
 Where you can find me:
 * Personal website: [xb.heliosvoid.com](https://xb.heliosvoid.com/)
